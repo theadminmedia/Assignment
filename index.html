@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNILESA CYBER SECURITY 100 LEVEL ASSIGNMENT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>UNILESA CYBER SECURITY 100 LEVEL ASSIGNMENT</h1>
+    <div class="nav-buttons">
+        <button onclick="showUser()">User Dashboard</button>
+        <button onclick="adminLogin()">Admin Dashboard</button>
+    </div>
+</header>
+
+<!-- USER DASHBOARD -->
+<section id="userDashboard" class="active">
+    <h2>User Dashboard</h2>
+    <div id="assignmentList"></div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section id="adminDashboard">
+    <h2>Admin Dashboard</h2>
+
+    <div class="upload-box">
+        <input type="file" id="fileInput" accept="image/*,application/pdf">
+        <input type="text" id="description" placeholder="Assignment Description">
+        <input type="date" id="dueDate">
+        <button onclick="uploadAssignment()">Upload Assignment</button>
+    </div>
+
+    <h3>Uploaded Assignments</h3>
+    <div id="adminAssignmentList"></div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>

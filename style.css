@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Background Image Layer */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b') no-repeat center center;
+    background-size: cover;
+    opacity: 0.5; /* 50% opacity */
+    z-index: -2;
+}
+
+/* Dark Navy Overlay for better visibility */
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #001f3f;
+    opacity: 0.6; /* Adjust between 0.5 - 0.7 if needed */
+    z-index: -1;
+}
+
+header {
+    background: #001f3f;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background: #00aaff;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0074D9;
+}
+
+section {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+.upload-box input {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 300px;
+}
+
+.assignment-card {
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+
+/* Hover effect */
+input:hover,
+textarea:hover {
+    opacity: 0.7;
+}
+
+/* When clicked (focused) */
+input:focus,
+textarea:focus {
+    opacity: 1;
+    
+    color: white;
+}
+
+/* Remove yellow autofill background (Chrome fix) */
+input:-webkit-autofill,
+textarea:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset;
+    -webkit-text-fill-color: white !important;
+}
